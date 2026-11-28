@@ -1,0 +1,8 @@
+set_property IOSTANDARD LVCMOS33 [get_ports {GPIO_EMIO_tri_io[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {GPIO_EMIO_tri_io[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {GPIO_EMIO_tri_io[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {GPIO_EMIO_tri_io[0]}]
+set_property PACKAGE_PIN AC16 [get_ports {GPIO_EMIO_tri_io[0]}]
+set_property PACKAGE_PIN AC17 [get_ports {GPIO_EMIO_tri_io[1]}]
+set_property PACKAGE_PIN AH18 [get_ports {GPIO_EMIO_tri_io[2]}]
+set_property PACKAGE_PIN AE18 [get_ports {GPIO_EMIO_tri_io[3]}]

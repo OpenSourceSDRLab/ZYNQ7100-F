@@ -1,0 +1,35 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.11273",
+   "Default View_TopLeft":"14,-68",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 1280 -y 370 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 1280 -y 390 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 230 -y 410 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 3 -x 920 -y 220 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 4 -x 1160 -y 70 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x 230 -y 210 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 2 -x 610 -y 210 -defaultsOSRD
+preplace inst pl_bram_rd_0 -pg 1 -lvl 3 -x 920 -y 80 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 20 100 450 70 780
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 30 110 430
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 2 440 60 760
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 3 1 1060 60n
+preplace netloc axi_mem_intercon_M00_AXI 1 2 1 N 200
+preplace netloc axi_mem_intercon_M01_AXI 1 2 1 770 60n
+preplace netloc pl_bram_rd_0_BRAM_PORT 1 3 1 N 80
+preplace netloc processing_system7_0_DDR 1 1 4 NJ 370 NJ 370 NJ 370 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 4 NJ 390 NJ 390 NJ 390 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 460 130n
+levelinfo -pg 1 0 230 610 920 1160 1280
+pagesize -pg 1 -db -bbox -sgen 0 0 1400 520
+"
+}
+{
+   "da_axi4_cnt":"8",
+   "da_bram_cntlr_cnt":"2",
+   "da_clkrst_cnt":"1",
+   "da_ps7_cnt":"1"
+}

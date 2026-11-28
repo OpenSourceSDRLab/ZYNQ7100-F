@@ -1,0 +1,140 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.595434",
+   "Default View_TopLeft":"-1003,0",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port hdmi_out_i2c -pg 1 -lvl 7 -x 2690 -y 670 -defaultsOSRD
+preplace port fmc_iic -pg 1 -lvl 7 -x 2690 -y 690 -defaultsOSRD
+preplace port DDR3_0 -pg 1 -lvl 7 -x 2690 -y 140 -defaultsOSRD
+preplace port SYS_CLK_0 -pg 1 -lvl 0 -x 0 -y 290 -defaultsOSRD
+preplace port MDIO_PHY_0 -pg 1 -lvl 7 -x 2690 -y 890 -defaultsOSRD
+preplace port RGMII_0 -pg 1 -lvl 7 -x 2690 -y 910 -defaultsOSRD
+preplace port DDR -pg 1 -lvl 7 -x 2690 -y 630 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 7 -x 2690 -y 650 -defaultsOSRD
+preplace port GPIO_0_0 -pg 1 -lvl 7 -x 2690 -y 610 -defaultsOSRD
+preplace port fmc_0_0 -pg 1 -lvl 7 -x 2690 -y 1150 -defaultsOSRD
+preplace port fmc_0_1 -pg 1 -lvl 7 -x 2690 -y 1170 -defaultsOSRD
+preplace port fmc_1_0 -pg 1 -lvl 7 -x 2690 -y 1440 -defaultsOSRD
+preplace port io_40pin_0 -pg 1 -lvl 7 -x 2690 -y 1290 -defaultsOSRD
+preplace port io_40pin_1 -pg 1 -lvl 7 -x 2690 -y 1310 -defaultsOSRD
+preplace port IIC_0 -pg 1 -lvl 7 -x 2690 -y 980 -defaultsOSRD
+preplace port port-id_hdmi_out_clk -pg 1 -lvl 7 -x 2690 -y 1730 -defaultsOSRD
+preplace port port-id_hdmi_hsync -pg 1 -lvl 7 -x 2690 -y 1960 -defaultsOSRD
+preplace port port-id_hdmi_vsync -pg 1 -lvl 7 -x 2690 -y 1980 -defaultsOSRD
+preplace port port-id_hdmi_data_e -pg 1 -lvl 7 -x 2690 -y 1920 -defaultsOSRD
+preplace port port-id_clk_in1_0 -pg 1 -lvl 0 -x 0 -y 780 -defaultsOSRD
+preplace portBus hdmi_data -pg 1 -lvl 7 -x 2690 -y 1940 -defaultsOSRD
+preplace portBus reset_rtl_0 -pg 1 -lvl 7 -x 2690 -y 1520 -defaultsOSRD
+preplace portBus pwm_0 -pg 1 -lvl 7 -x 2690 -y 1600 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 6 -x 2400 -y 710 -defaultsOSRD
+preplace inst axi_ethernet_0 -pg 1 -lvl 3 -x 940 -y 670 -defaultsOSRD
+preplace inst axi_ethernet_0_dma -pg 1 -lvl 4 -x 1380 -y 660 -defaultsOSRD
+preplace inst axi_ethernet_0_refclk -pg 1 -lvl 2 -x 540 -y 780 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -x 540 -y 1180 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 200 -y 670 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 5 -x 1880 -y 480 -defaultsOSRD
+preplace inst mig_7series_0 -pg 1 -lvl 6 -x 2400 -y 180 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 5 -x 1880 -y 1040 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 5 -x 1880 -y 780 -defaultsOSRD
+preplace inst axi_interconnect_1 -pg 1 -lvl 5 -x 1880 -y 150 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 4 -x 1380 -y 190 -defaultsOSRD
+preplace inst fmc_0 -pg 1 -lvl 6 -x 2400 -y 1160 -defaultsOSRD
+preplace inst fmc_1 -pg 1 -lvl 6 -x 2400 -y 1440 -defaultsOSRD
+preplace inst io_40pin -pg 1 -lvl 6 -x 2400 -y 1300 -defaultsOSRD
+preplace inst PWM_0 -pg 1 -lvl 6 -x 2400 -y 1600 -defaultsOSRD
+preplace inst axi_iic_0 -pg 1 -lvl 6 -x 2400 -y 1000 -defaultsOSRD
+preplace inst v_axi4s_vid_out_0 -pg 1 -lvl 6 -x 2400 -y 2010 -defaultsOSRD
+preplace inst axis_subset_converter_0 -pg 1 -lvl 5 -x 1880 -y 1390 -defaultsOSRD
+preplace inst v_tc_0 -pg 1 -lvl 5 -x 1880 -y 1660 -defaultsOSRD
+preplace inst VCC -pg 1 -lvl 4 -x 1380 -y 1410 -defaultsOSRD
+preplace inst axi_dynclk_0 -pg 1 -lvl 6 -x 2400 -y 1750 -defaultsOSRD
+preplace inst axi_vdma_0 -pg 1 -lvl 4 -x 1380 -y 1060 -defaultsOSRD
+preplace inst rst_ps7_0_150M -pg 1 -lvl 4 -x 1380 -y 390 -defaultsOSRD
+preplace netloc Net 1 0 7 30 870 370 870 740 900 1160 940 1600 1500 2160 870 2650
+preplace netloc PWM_0_pwm 1 6 1 NJ 1600
+preplace netloc VCC_dout 1 4 1 NJ 1410
+preplace netloc axi_dynclk_0_PXL_CLK_O 1 4 3 1710 1840 2100 1840 2670
+preplace netloc axi_ethernet_0_dma_mm2s_cntrl_reset_out_n 1 2 3 790 860 NJ 860 1560
+preplace netloc axi_ethernet_0_dma_mm2s_introut 1 4 1 1670 740n
+preplace netloc axi_ethernet_0_dma_mm2s_prmry_reset_out_n 1 2 3 780 870 NJ 870 1600
+preplace netloc axi_ethernet_0_dma_s2mm_introut 1 4 1 1650 760n
+preplace netloc axi_ethernet_0_dma_s2mm_prmry_reset_out_n 1 2 3 770 880 NJ 880 1590
+preplace netloc axi_ethernet_0_dma_s2mm_sts_reset_out_n 1 2 3 760 890 NJ 890 1570
+preplace netloc axi_ethernet_0_interrupt 1 3 2 1070J 830 1630
+preplace netloc axi_ethernet_0_mac_irq 1 3 2 1080J 820 1640
+preplace netloc axi_ethernet_0_phy_rst_n 1 3 4 1130J 910 NJ 910 NJ 910 2660J
+preplace netloc axi_ethernet_0_refclk_clk_out1 1 2 1 700 760n
+preplace netloc axi_ethernet_0_refclk_clk_out2 1 2 1 710 760n
+preplace netloc axi_iic_0_iic2intc_irpt 1 4 3 1720 1510 2070J 1520 2640
+preplace netloc axi_vdma_0_mm2s_introut 1 4 1 1610 1090n
+preplace netloc clk_in1_0_1 1 0 2 NJ 780 NJ
+preplace netloc mig_7series_0_mmcm_locked 1 3 4 1200 290 NJ 290 NJ 290 2630
+preplace netloc mig_7series_0_ui_clk 1 3 4 1200 90 1700 280 2170 280 2650
+preplace netloc mig_7series_0_ui_clk_sync_rst 1 3 4 1190 490 1650J 300 NJ 300 2660
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 4 2 1710 270 2160J
+preplace netloc processing_system7_0_FCLK_CLK1 1 2 5 750 920 1140 500 1700 1160 2130 880 2630
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 7 20 370 NJ 370 NJ 370 1120 20 NJ 20 2090 80 2670
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 5 380 700 730 910 1120 950 1590 1200 2170
+preplace netloc rst_ps7_0_150M_interconnect_aresetn 1 4 1 1710 410n
+preplace netloc rst_ps7_0_150M_peripheral_aresetn 1 4 1 1690 430n
+preplace netloc v_axi4s_vid_out_0_vid_active_video 1 6 1 NJ 1920
+preplace netloc v_axi4s_vid_out_0_vid_data 1 6 1 NJ 1940
+preplace netloc v_axi4s_vid_out_0_vid_hsync 1 6 1 NJ 1960
+preplace netloc v_axi4s_vid_out_0_vid_vsync 1 6 1 NJ 1980
+preplace netloc v_axi4s_vid_out_0_vtg_ce 1 4 3 1720 2180 NJ 2180 2640
+preplace netloc v_tc_0_irq 1 4 2 1710 1470 2040
+preplace netloc xlconcat_0_dout 1 5 1 2080 790n
+preplace netloc S00_AXI_1 1 4 3 1710 30 NJ 30 2640
+preplace netloc SYS_CLK_0_1 1 0 6 20J 10 NJ 10 NJ 10 NJ 10 NJ 10 2170J
+preplace netloc axi_ethernet_0_dma_M_AXIS_CNTRL 1 2 3 810 840 NJ 840 1580
+preplace netloc axi_ethernet_0_dma_M_AXIS_MM2S 1 2 3 800 850 NJ 850 1620
+preplace netloc axi_ethernet_0_dma_M_AXI_MM2S 1 4 1 1660 360n
+preplace netloc axi_ethernet_0_dma_M_AXI_S2MM 1 4 1 1680 380n
+preplace netloc axi_ethernet_0_dma_M_AXI_SG 1 4 1 1670 400n
+preplace netloc axi_ethernet_0_m_axis_rxd 1 3 1 1190 590n
+preplace netloc axi_ethernet_0_m_axis_rxs 1 3 1 1180 610n
+preplace netloc axi_ethernet_0_mdio 1 3 4 1170J 900 NJ 900 2090J 890 NJ
+preplace netloc axi_ethernet_0_rgmii 1 3 4 1150J 920 NJ 920 NJ 920 2670J
+preplace netloc axi_iic_0_IIC 1 6 1 NJ 980
+preplace netloc axi_interconnect_0_M00_AXI 1 5 1 2080 690n
+preplace netloc axi_interconnect_1_M00_AXI 1 5 1 N 150
+preplace netloc axi_mem_intercon_M00_AXI 1 5 1 2150 480n
+preplace netloc axi_vdma_0_M_AXIS_MM2S 1 4 1 1620 1050n
+preplace netloc axi_vdma_0_M_AXI_MM2S 1 4 1 1680 720n
+preplace netloc axis_subset_converter_0_M_AXIS 1 5 1 2060 1390n
+preplace netloc fmc_0_GPIO 1 6 1 NJ 1150
+preplace netloc fmc_0_GPIO2 1 6 1 NJ 1170
+preplace netloc fmc_1_GPIO 1 6 1 NJ 1440
+preplace netloc io_40pin_GPIO 1 6 1 NJ 1290
+preplace netloc io_40pin_GPIO2 1 6 1 NJ 1310
+preplace netloc mig_7series_0_DDR3 1 6 1 NJ 140
+preplace netloc processing_system7_0_DDR 1 6 1 NJ 630
+preplace netloc processing_system7_0_FIXED_IO 1 6 1 NJ 650
+preplace netloc processing_system7_0_GPIO_0 1 6 1 NJ 610
+preplace netloc processing_system7_0_IIC_0 1 6 1 NJ 670
+preplace netloc processing_system7_0_IIC_1 1 6 1 NJ 690
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 6 390 880 700J 930 NJ 930 1660J 660 2080J 550 2630
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 690 560n
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 2 800 940 1200J
+preplace netloc ps7_0_axi_periph_M02_AXI 1 2 4 800J 1160 1170J 1170 NJ 1170 2090
+preplace netloc ps7_0_axi_periph_M03_AXI 1 2 2 NJ 1150 1070
+preplace netloc ps7_0_axi_periph_M04_AXI 1 2 3 NJ 1170 1070J 1180 1580
+preplace netloc ps7_0_axi_periph_M05_AXI 1 2 4 N 1190 NJ 1190 NJ 1190 2150J
+preplace netloc ps7_0_axi_periph_M06_AXI 1 2 4 800 1240 NJ 1240 NJ 1240 2110J
+preplace netloc ps7_0_axi_periph_M07_AXI 1 2 4 760 1250 NJ 1250 NJ 1250 2100J
+preplace netloc ps7_0_axi_periph_M08_AXI 1 2 4 690J 1260 NJ 1260 NJ 1260 2080
+preplace netloc ps7_0_axi_periph_M09_AXI 1 2 4 NJ 1270 NJ 1270 NJ 1270 2140
+preplace netloc v_tc_0_vtiming_out 1 5 1 2050 1640n
+levelinfo -pg 1 0 200 540 940 1380 1880 2400 2690
+pagesize -pg 1 -db -bbox -sgen -130 0 2850 2190
+"
+}
+{
+   "da_aeth_cnt":"2",
+   "da_axi4_cnt":"31",
+   "da_board_cnt":"8",
+   "da_clkrst_cnt":"5",
+   "da_ps7_cnt":"2"
+}

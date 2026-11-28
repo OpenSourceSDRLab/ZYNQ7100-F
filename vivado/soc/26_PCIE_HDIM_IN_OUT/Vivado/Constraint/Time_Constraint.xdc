@@ -1,0 +1,10 @@
+# HDMI data input
+create_clock -period 6.734 -name hdmi_in_clk -waveform {0.000 3.367} [get_ports hdmi_in_clk]
+set_input_delay -clock [get_clocks hdmi_in_clk] -min -add_delay 2.500 [get_ports {hdmi_in_data[*]}]
+set_input_delay -clock [get_clocks hdmi_in_clk] -max -add_delay 3.500 [get_ports {hdmi_in_data[*]}]
+set_input_delay -clock [get_clocks hdmi_in_clk] -min -add_delay 2.500 [get_ports hdmi_in_de]
+set_input_delay -clock [get_clocks hdmi_in_clk] -max -add_delay 3.500 [get_ports hdmi_in_de]
+set_input_delay -clock [get_clocks hdmi_in_clk] -min -add_delay 2.500 [get_ports hdmi_in_hs]
+set_input_delay -clock [get_clocks hdmi_in_clk] -max -add_delay 3.500 [get_ports hdmi_in_hs]
+set_input_delay -clock [get_clocks hdmi_in_clk] -min -add_delay 2.500 [get_ports hdmi_in_vs]
+set_input_delay -clock [get_clocks hdmi_in_clk] -max -add_delay 3.500 [get_ports hdmi_in_vs]

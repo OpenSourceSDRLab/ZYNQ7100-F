@@ -1,0 +1,11 @@
+set_property PACKAGE_PIN AC16 [get_ports {o_led[0]}]
+set_property PACKAGE_PIN AC17 [get_ports {o_led[1]}]
+set_property PACKAGE_PIN AH18 [get_ports {o_led[2]}]
+set_property PACKAGE_PIN AE18 [get_ports {o_led[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[0]}]
+
+set_property PACKAGE_PIN AD18 [get_ports i_clk]
+set_property IOSTANDARD LVCMOS33 [get_ports i_clk]

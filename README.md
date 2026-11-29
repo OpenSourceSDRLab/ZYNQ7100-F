@@ -31,7 +31,7 @@ This board is the XC7Z100 "7100" carrier used by these OpenSourceSDRLab FMC card
 | FMC-AD9371 | <https://github.com/OpenSourceSDRLab/FMC-AD9371> (folder `vivado/7100_MAX`) |
 | FMC AD936x card | `vivado/fmc-ad936x` in this repository; card files in <https://github.com/OpenSourceSDRLab/FMC-AD936X> |
 
-Looking for a board with the RF transceiver already on it? See [XC7Z100-ADRV9009](https://github.com/OpenSourceSDRLab/XC7Z100-ADRV9009), [XC7Z100-ADRV9371](https://github.com/OpenSourceSDRLab/XC7Z100-ADRV9371) and [7100_2XAD9361](https://github.com/OpenSourceSDRLab/7100_2XAD9361). These are different boards; do not load their images on this one.
+Looking for a board with the RF transceiver already on it? See [XC7Z100-ADRV9009](https://github.com/OpenSourceSDRLab/XC7Z100-ADRV9009), [XC7Z100-ADRV9371](https://github.com/OpenSourceSDRLab/XC7Z100-ADRV9371) and [7100-2xAD9361](https://github.com/OpenSourceSDRLab/7100-2xAD9361). These are different boards; do not load their images on this one.
 
 ## Quick start
 

@@ -5,8 +5,8 @@
 Schematic, board drawings, pin assignments, Vivado / Vitis 2023.1 demo designs and prebuilt files for the **OpenSourceSDRLab ZYNQ7100-F**, a Xilinx Zynq-7000 XC7Z100 development board with an FMC HPC connector and a PCIe 2.0 x4 edge connector.
 
 <p align="center">
-  <img src="images/ZYNQ7100-F-board-outline.png" alt="ZYNQ7100-F board outline and dimensions" width="55%">
-  <img src="images/ZYNQ7100-F-block-diagram.png" alt="ZYNQ7100-F block diagram" width="40%">
+  <img src="images/ZYNQ7100-F-main.jpg" alt="ZYNQ7100-F" width="45%">
+  <img src="images/ZYNQ7100-F-kit.jpg" alt="ZYNQ7100-F with 12 V power adapter, USB cables, card reader and microSD card" width="45%">
 </p>
 
 ## About the board
@@ -20,6 +20,11 @@ Schematic, board drawings, pin assignments, Vivado / Vitis 2023.1 demo designs a
 - Other: 4 PL keys, PL LEDs, 4-wire PWM fan, boot-mode DIP switch
 - Power: 12 V DC (10 to 14 V) or from the PCIe slot; board size 202.8 x 106.7 x 39.5 mm
 - Software: Vivado / Vitis **2023.1**
+
+<p align="center">
+  <img src="images/ZYNQ7100-F-board-outline.png" alt="ZYNQ7100-F board outline and dimensions" width="55%">
+  <img src="images/ZYNQ7100-F-block-diagram.png" alt="ZYNQ7100-F block diagram" width="40%">
+</p>
 
 ## RF cards for this board
 
@@ -52,7 +57,7 @@ The full steps are in the **[Quick Start Guide](docs/Quick-Start-Guide.md)** ([P
 | `vivado/fmc-ad936x/` | Vivado design for an AD936x FMC card on this carrier (based on the Analog Devices HDL library) |
 | `linux/` | PetaLinux 2023.1 board configuration, device tree and the Vivado design of the Linux hardware |
 | `docs/` | Quick Start Guide (Markdown and PDF) |
-| `images/` | Board outline and block diagram |
+| `images/` | Product photos, board outline and block diagram |
 
 ## Downloads (Releases)
 
